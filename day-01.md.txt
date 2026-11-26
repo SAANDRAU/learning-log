@@ -1,0 +1,3 @@
+# Day 1
+Installed Git, VS Code and Python.
+Created my learning-log repo on GitHub.
